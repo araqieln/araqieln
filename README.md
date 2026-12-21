@@ -4,9 +4,10 @@
 
 ```console
 $ whoami
-araqieln  ::  angehender Fachinformatiker für Systemintegration
+araqieln :: angehender Fachinformatiker (SI)
 $ cat goal.txt
-Netzwerke verstehen, Systeme sauber betreiben, Sicherheit von Anfang an mitdenken.
+Netzwerke verstehen, Systeme sauber betreiben,
+Sicherheit von Anfang an mitdenken.
 ```
 
 ### `> about`

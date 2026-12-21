@@ -4,17 +4,18 @@
 
 ```console
 $ whoami
-araqieln :: angehender Fachinformatiker (SI)
+araqieln :: aspiring IT specialist (system integration)
 $ cat goal.txt
-Netzwerke verstehen, Systeme sauber betreiben,
-Sicherheit von Anfang an mitdenken.
+understand networks, run systems cleanly,
+think security from day one.
 ```
 
 ### `> about`
 
-Ich suche eine **Ausbildung als Fachinformatiker für Systemintegration** (NRW).
-Ich lerne am liebsten, indem ich Dinge selbst aufbaue, kaputt mache und dokumentiere.
-Mein langfristiges Ziel ist IT-Security.
+I'm working toward becoming a **Fachinformatiker für Systemintegration** in Germany
+and I'm open to **Ausbildung** opportunities in NRW.
+I learn by building things, breaking them and documenting what I find.
+Long-term goal: IT security.
 
 ### `> stack`
 
@@ -28,14 +29,10 @@ Mein langfristiges Ziel ist IT-Security.
 
 ### `> projects`
 
-- [**tabwy**](https://github.com/araqieln/tabwy) — Firefox-Erweiterung: Suchergebnisse per Linksklick im Hintergrund-Tab öffnen.
+- [**tabwy**](https://github.com/araqieln/tabwy) — Firefox extension: left-click a search result to open it in a background tab.
 
 ### `> languages`
 
-Deutsch · Türkisch · Englisch
-
----
-
-<sub><code>// english</code> — Aspiring IT systems integration apprentice in Germany. Networks, Linux, security. I learn by building and documenting.</sub>
+German · Turkish · English
 
 <p align="right"><sub><code>connected to the wired_</code></sub></p>
